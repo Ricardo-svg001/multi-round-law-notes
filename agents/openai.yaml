@@ -1,0 +1,13 @@
+interface:
+  display_name: 多輪法律講義
+  short_description: 以五輪逐步深化六科法律講義，固定概念、法源、爭點與考點分級
+  default_prompt: 請使用 $multi-round-law-notes，為我製作刑事訴訟法羈押篇的第一輪講義。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
